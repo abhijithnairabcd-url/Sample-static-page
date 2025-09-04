@@ -1,0 +1,87 @@
+.header{
+    width:100%;
+    background:rgba(255, 204, 0, 0.281);
+    height: 10px;
+    padding-top: 80px;
+}
+.form{
+    width:30%;
+    float:left;
+    height:472px;
+    background: rgba(128, 128, 128, 0.288);
+    padding-top: 218px;
+}
+.right{
+    width:70%;
+    float:left;
+    height:100%;
+    background: rgba(240, 5, 5, 0.146);
+    
+}
+
+.content{
+    height:690px
+}
+body{
+    margin: 0;
+}
+#name{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif,cursive;
+    margin-left: 136px;
+    margin-top: 65px;
+    color:rgba(16, 14, 14, 0.753)
+
+}
+.para{
+    font-family:  cursive;
+    width: 359px;
+    margin-left: 148px;
+    color:rgba(0, 0, 0, 0.719)
+}
+#terms{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif,cursive;
+    margin-left: 144px;
+    margin-top: 100px;
+    color: rgba(0, 0, 0, 0.616);
+}
+#show{
+    margin-left: 101px;
+    font-size: 73px;
+}
+.label{
+    font-size: 46px;
+    margin-left: 22px;
+}
+#get{
+    width: 257px;
+    height: 38px;
+    margin-top: 25px;
+    margin-left: 95px;
+    font-size: 17px;
+    padding-left: 13px;
+}
+.btn{
+    margin-left: 183px;
+    margin-top: 37px;
+    width: 94px;
+    height: 29px;
+    color:#fff;
+    font-weight: bold;
+    background: rgb(57, 57, 152);
+}
+.btn:hover{
+    background: rgb(47, 47, 81);
+}
+.about{
+    margin-left: 131px;
+    margin-top:-21px
+}
+.link{
+    text-decoration: none;
+}
+.link:link{
+    color:rgba(84, 68, 2, 0.518)
+}
+.link:visited{
+    color:rgba(77, 62, 2, 0.731)
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="index.css" type="text/css" rel="stylesheet">
+    <style>
+        input{
+            border-radius: 18px;
+            border: 0cap;
+        }
+        button{
+            border-radius: 18px;
+            border: 0cap;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-body">
+        <div class="header">
+            <p class ="about"><a class = "link" href="index.html">Home</a> | <a class = "link" href="index.html">About</a> | <a class = "link" href="index.html">Settings</a>
+        </div>
+        <div class="content">
+             <div class="right">
+                <h1 id="name" >Hey,ready to connect</h1>
+                <blockquote class="para"> believe meaningful connections open the door to learning, growth, and collaboration. By connecting with me, you’re not just adding another contact—you’re building a bridge to fresh ideas, creative solutions, and opportunities to work together. Whether it’s sharing knowledge, exploring new projects, or simply exchanging perspectives, I bring enthusiasm, curiosity, and dedication to every interaction. Let’s connect and create something impactful together.</blockquote>
+                <h1 id="show">To connect fill the form .</h1>
+                <p id="terms">Check the <a href="index.html" style="text-decoration: none;">terms and conditions</a>before you connect</p>
+             </div> 
+             <div class="form">
+                
+                    <label class="label">To connect enter your</label>
+                    <input id="get" type="text" placeholder="FullName"><br>
+                    <button onclick="main()"class="btn">Connect</button>
+
+
+             </div>       
+        </div>   
+
+        
+    </div>
+ <script>
+    function main(){
+        console.log("hi")
+        input=document.getElementById("get").value;
+        input="Thanks,"+input;
+        document.getElementById("show").innerHTML=input;
+    }
+ </script>   
+</body>
+</html>
